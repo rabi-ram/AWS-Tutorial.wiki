@@ -40,37 +40,37 @@
 * Multi-account management, Service Control Policies (SCPs)
 
 ## 3. AWS Compute Services
-Amazon EC2 (Elastic Compute Cloud)
-Launch & manage virtual servers
+### Amazon EC2 (Elastic Compute Cloud)
+* Launch & manage virtual servers
 
-EC2 Instance Types & Families
+* EC2 Instance Types & Families
 
-AMIs (Amazon Machine Images)
+* AMIs (Amazon Machine Images)
 
-Security Groups & Key Pairs
+* Security Groups & Key Pairs
 
-Elastic IPs, User Data, Metadata
+* Elastic IPs, User Data, Metadata
 
-EC2 Purchasing Options:
+### EC2 Purchasing Options:
 
-On-Demand, Reserved, Spot Instances, Savings Plans
+* On-Demand, Reserved, Spot Instances, Savings Plans
 
-Auto Scaling
+### Auto Scaling
 
-Launch configurations/templates, Scaling policies
+* Launch configurations/templates, Scaling policies
 
-Elastic Load Balancer (ELB)
+### Elastic Load Balancer (ELB)
 
-Application (ALB), Network (NLB), Gateway Load Balancers
+* Application (ALB), Network (NLB), Gateway Load Balancers
 
-Health checks and listener rules
+* Health checks and listener rules
 
-AWS Lambda
-Serverless Compute
+### AWS Lambda
+* Serverless Compute
 
-Event-driven architecture
+* Event-driven architecture
 
-Integration with API Gateway, S3, CloudWatch
+* Integration with API Gateway, S3, CloudWatch
 
 ## 4. AWS Storage Services
 Amazon S3 (Simple Storage Service)
