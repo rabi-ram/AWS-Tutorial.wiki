@@ -73,26 +73,26 @@
 * Integration with API Gateway, S3, CloudWatch
 
 ## 4. AWS Storage Services
-Amazon S3 (Simple Storage Service)
-Object storage for any type of data
+### Amazon S3 (Simple Storage Service)
+*** Object storage for any type of data**
 
-Buckets, Objects, Versioning
+* Buckets, Objects, Versioning
 
-Lifecycle policies (transitioning to IA or Glacier)
+* Lifecycle policies (transitioning to IA or Glacier)
 
-Storage Classes:
+*** Storage Classes:**
 
-Standard, Standard-IA, One Zone-IA, Intelligent-Tiering, Glacier, Glacier Deep Archive
+* Standard, Standard-IA, One Zone-IA, Intelligent-Tiering, Glacier, Glacier Deep Archive
 
-S3 Security:
+*** S3 Security:**
 
-Bucket policies, Block Public Access, Encryption (SSE-S3, SSE-KMS)
+* Bucket policies, Block Public Access, Encryption (SSE-S3, SSE-KMS)
 
-S3 Access Points & VPC Endpoints
+*** S3 Access Points & VPC Endpoints**
 
-S3 Replication:
+*** S3 Replication:**
 
-Cross-Region Replication (CRR) & Same-Region Replication (SRR)
+* Cross-Region Replication (CRR) & Same-Region Replication (SRR)
 
 Amazon EBS (Elastic Block Store)
 Persistent block storage for EC2
