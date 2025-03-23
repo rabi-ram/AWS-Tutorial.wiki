@@ -1,5 +1,5 @@
 # ## ********AWS Certified Solutions Architect – Associate Course Content Brief********
-1. Introduction to AWS & Cloud Fundamentals
+## 1. Introduction to AWS & Cloud Fundamentals
 What is Cloud Computing?
 
 IaaS, PaaS, SaaS models
