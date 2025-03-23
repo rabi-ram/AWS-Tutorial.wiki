@@ -80,31 +80,31 @@
 
 * Lifecycle policies (transitioning to IA or Glacier)
 
-*** Storage Classes:**
+* **Storage Classes:**
 
 * Standard, Standard-IA, One Zone-IA, Intelligent-Tiering, Glacier, Glacier Deep Archive
 
-*** S3 Security:**
+* **S3 Security:**
 
 * Bucket policies, Block Public Access, Encryption (SSE-S3, SSE-KMS)
 
 *** S3 Access Points & VPC Endpoints**
 
-*** S3 Replication:**
+* **S3 Replication:**
 
 * Cross-Region Replication (CRR) & Same-Region Replication (SRR)
 
-Amazon EBS (Elastic Block Store)
-Persistent block storage for EC2
+### Amazon EBS (Elastic Block Store)
+* Persistent block storage for EC2
 
-Volume types (gp3, io1/io2, st1, sc1)
+* Volume types (gp3, io1/io2, st1, sc1)
 
-Snapshots, Encryption, Backup strategies
+* Snapshots, Encryption, Backup strategies
 
-Amazon EFS (Elastic File System)
-Managed NFS file system for EC2
+### Amazon EFS (Elastic File System)
+* Managed NFS file system for EC2
 
-Scalability & use cases (shared file systems)
+* Scalability & use cases (shared file systems)
 
 ## 5. AWS Database Services
 Amazon RDS (Relational Database Service)
