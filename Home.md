@@ -22,7 +22,7 @@ Shared Responsibility Model
 
 AWS responsibilities vs Customer responsibilities
 
-2. Identity & Access Management (IAM)
+## 2. Identity & Access Management (IAM)
 * IAM Users, Groups, and Roles
 
 * Authentication & Authorization
@@ -39,7 +39,7 @@ AWS responsibilities vs Customer responsibilities
 
 * Multi-account management, Service Control Policies (SCPs)
 
-3. AWS Compute Services
+## 3. AWS Compute Services
 Amazon EC2 (Elastic Compute Cloud)
 Launch & manage virtual servers
 
@@ -72,7 +72,7 @@ Event-driven architecture
 
 Integration with API Gateway, S3, CloudWatch
 
-4. AWS Storage Services
+## 4. AWS Storage Services
 Amazon S3 (Simple Storage Service)
 Object storage for any type of data
 
@@ -106,7 +106,7 @@ Managed NFS file system for EC2
 
 Scalability & use cases (shared file systems)
 
-5. AWS Database Services
+## 5. AWS Database Services
 Amazon RDS (Relational Database Service)
 Managed SQL database engines (MySQL, PostgreSQL, MariaDB, Oracle, SQL Server, Aurora)
 
@@ -130,7 +130,7 @@ High-performance relational database engine compatible with MySQL/PostgreSQL
 
 Auto Scaling, Serverless, Multi-AZ support
 
-6. Networking & Content Delivery
+## 6. Networking & Content Delivery
 Amazon VPC (Virtual Private Cloud)
 Core Networking:
 
@@ -154,7 +154,7 @@ Global Content Delivery Network (CDN)
 
 Edge locations, caching strategies, signed URLs
 
-7. High Availability & Fault Tolerance
+## 7. High Availability & Fault Tolerance
 Multi-AZ and Multi-Region architectures
 
 Elastic Load Balancers
@@ -163,7 +163,7 @@ Auto Scaling Groups
 
 Backup strategies using S3, EBS Snapshots, AWS Backup
 
-8. Monitoring, Logging & Compliance
+## 8. Monitoring, Logging & Compliance
 Amazon CloudWatch
 Metrics, Logs, Alarms, Dashboards
 
@@ -180,7 +180,7 @@ Resource inventory, configuration history, compliance checks
 AWS Trusted Advisor
 Real-time recommendations (security, fault tolerance, cost optimization)
 
-9. Security & Encryption
+## 9. Security & Encryption
 AWS Key Management Service (KMS)
 
 Key creation, rotation, usage
@@ -195,7 +195,7 @@ AWS WAF (Web Application Firewall)
 
 Protecting applications from common web exploits
 
-10. Application Integration
+## 10. Application Integration
 Amazon SQS (Simple Queue Service)
 Decoupling microservices, message queues
 
@@ -208,7 +208,7 @@ Event-driven workflows and integrations
 AWS Step Functions
 Serverless orchestration for microservices
 
-11. Infrastructure as Code & Automation
+## 11. Infrastructure as Code & Automation
 AWS CloudFormation
 Declarative way to provision AWS resources
 
@@ -219,7 +219,7 @@ Automating resource management
 
 (Optional Addition: Brief on Terraform usage for AWS)
 
-12. Cost Management & Optimization
+## 12. Cost Management & Optimization
 AWS Pricing Models: On-Demand, Reserved, Spot, Savings Plans
 
 AWS Budgets & Cost Explorer
@@ -228,7 +228,7 @@ Trusted Advisor Cost checks
 
 S3 lifecycle policies, EC2 right-sizing, Reserved Instances planning
 
-13. Exam Preparation & Practice
+## 13. Exam Preparation & Practice
 Review of AWS Well-Architected Framework (Five Pillars)
 
 Sample exam questions & explanations
@@ -236,18 +236,3 @@ Sample exam questions & explanations
 Hands-on labs aligned with exam scenarios
 
 Real-world case studies
-
-Teaching Approach:
-Lab-First Approach: Each concept is demonstrated live with hands-on labs.
-
-Architecture Diagrams & Whiteboarding
-
-Real-World Scenarios: Focus on solutions architecting
-
-Quizzes & Practice Exams after every module
-
-Capstone Project:
-
-Design & implement a scalable, secure, cost-optimized architecture on AWS.
-
-
