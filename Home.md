@@ -23,19 +23,19 @@
 * AWS responsibilities vs Customer responsibilities
 
 ## 2. Identity & Access Management (IAM)
-* IAM Users, Groups, and Roles
+### IAM Users, Groups, and Roles
 
 * Authentication & Authorization
 
 * Assigning permissions via IAM Policies (JSON-based)
 
-* MFA (Multi-Factor Authentication)
+### MFA (Multi-Factor Authentication)
 
-* IAM Best Practices
+### IAM Best Practices
 
-* IAM Role use cases: Cross-account access, EC2 roles
+### IAM Role use cases: Cross-account access, EC2 roles
 
-* AWS Organizations
+### AWS Organizations
 
 * Multi-account management, Service Control Policies (SCPs)
 
