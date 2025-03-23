@@ -88,7 +88,7 @@
 
 * Bucket policies, Block Public Access, Encryption (SSE-S3, SSE-KMS)
 
-*** S3 Access Points & VPC Endpoints**
+* **S3 Access Points & VPC Endpoints**
 
 * **S3 Replication:**
 
@@ -107,132 +107,132 @@
 * Scalability & use cases (shared file systems)
 
 ## 5. AWS Database Services
-Amazon RDS (Relational Database Service)
-Managed SQL database engines (MySQL, PostgreSQL, MariaDB, Oracle, SQL Server, Aurora)
+### Amazon RDS (Relational Database Service)
+* Managed SQL database engines (MySQL, PostgreSQL, MariaDB, Oracle, SQL Server, Aurora)
 
-High Availability with Multi-AZ deployments
+* High Availability with Multi-AZ deployments
 
-Read Replicas for scalability
+* Read Replicas for scalability
 
-Automated backups, snapshots, and failover
+* Automated backups, snapshots, and failover
 
-Amazon DynamoDB
-Fully managed NoSQL database
+### Amazon DynamoDB
+* Fully managed NoSQL database
 
-Key-value & document store
+* Key-value & document store
 
-Global Tables for cross-region replication
+* Global Tables for cross-region replication
 
-Auto Scaling & DAX (DynamoDB Accelerator)
+* Auto Scaling & DAX (DynamoDB Accelerator)
 
-Amazon Aurora
-High-performance relational database engine compatible with MySQL/PostgreSQL
+### Amazon Aurora
+* High-performance relational database engine compatible with MySQL/PostgreSQL
 
-Auto Scaling, Serverless, Multi-AZ support
+* Auto Scaling, Serverless, Multi-AZ support
 
 ## 6. Networking & Content Delivery
-Amazon VPC (Virtual Private Cloud)
-Core Networking:
+### Amazon VPC (Virtual Private Cloud)
+* **Core Networking:**
 
-Subnets (Public/Private), Route Tables
+* Subnets (Public/Private), Route Tables
 
-Internet Gateway, NAT Gateway
+* Internet Gateway, NAT Gateway
 
-VPC Peering, Transit Gateway, VPC Endpoints
+* VPC Peering, Transit Gateway, VPC Endpoints
 
-Security Groups vs Network ACLs
+* **Security Groups vs Network ACLs**
 
-High availability and fault-tolerant network design
+* **High availability and fault-tolerant network design**
 
-Elastic Load Balancing (ELB)
-Balancing traffic across multiple EC2 instances
+### Elastic Load Balancing (ELB)
+* Balancing traffic across multiple EC2 instances
 
-SSL/TLS termination, Sticky sessions
+* SSL/TLS termination, Sticky sessions
 
-Amazon CloudFront
-Global Content Delivery Network (CDN)
+### Amazon CloudFront
+* Global Content Delivery Network (CDN)
 
-Edge locations, caching strategies, signed URLs
+* Edge locations, caching strategies, signed URLs
 
 ## 7. High Availability & Fault Tolerance
-Multi-AZ and Multi-Region architectures
+* Multi-AZ and Multi-Region architectures
 
-Elastic Load Balancers
+* Elastic Load Balancers
 
-Auto Scaling Groups
+* Auto Scaling Groups
 
-Backup strategies using S3, EBS Snapshots, AWS Backup
+* Backup strategies using S3, EBS Snapshots, AWS Backup
 
 ## 8. Monitoring, Logging & Compliance
-Amazon CloudWatch
-Metrics, Logs, Alarms, Dashboards
+### Amazon CloudWatch
+* Metrics, Logs, Alarms, Dashboards
 
-Log Insights and custom metrics
+* Log Insights and custom metrics
 
-AWS CloudTrail
-Track API calls for auditing
+### AWS CloudTrail
+* Track API calls for auditing
 
-Integration with CloudWatch Logs
+* Integration with CloudWatch Logs
 
-AWS Config
-Resource inventory, configuration history, compliance checks
+### AWS Config
+* Resource inventory, configuration history, compliance checks
 
-AWS Trusted Advisor
-Real-time recommendations (security, fault tolerance, cost optimization)
+### AWS Trusted Advisor
+* Real-time recommendations (security, fault tolerance, cost optimization)
 
 ## 9. Security & Encryption
-AWS Key Management Service (KMS)
+### AWS Key Management Service (KMS)
 
-Key creation, rotation, usage
+* Key creation, rotation, usage
 
-AWS Secrets Manager & Systems Manager Parameter Store
+### AWS Secrets Manager & Systems Manager Parameter Store
 
-Secure storage for secrets, environment variables
+* Secure storage for secrets, environment variables
 
-AWS Shield (DDoS protection)
+### AWS Shield (DDoS protection)
 
-AWS WAF (Web Application Firewall)
+### AWS WAF (Web Application Firewall)
 
-Protecting applications from common web exploits
+* Protecting applications from common web exploits
 
 ## 10. Application Integration
-Amazon SQS (Simple Queue Service)
-Decoupling microservices, message queues
+### Amazon SQS (Simple Queue Service)
+* Decoupling microservices, message queues
 
-Amazon SNS (Simple Notification Service)
-Push notifications, fan-out messaging pattern
+### Amazon SNS (Simple Notification Service)
+* Push notifications, fan-out messaging pattern
 
-AWS EventBridge
-Event-driven workflows and integrations
+### AWS EventBridge
+* Event-driven workflows and integrations
 
-AWS Step Functions
-Serverless orchestration for microservices
+### AWS Step Functions
+* Serverless orchestration for microservices
 
 ## 11. Infrastructure as Code & Automation
-AWS CloudFormation
-Declarative way to provision AWS resources
+### AWS CloudFormation
+* Declarative way to provision AWS resources
 
-Stacks, templates, parameters, change sets
+* Stacks, templates, parameters, change sets
 
-AWS CLI & SDKs
-Automating resource management
+### AWS CLI & SDKs
+* Automating resource management
 
-(Optional Addition: Brief on Terraform usage for AWS)
+* (Optional Addition: Brief on Terraform usage for AWS)
 
 ## 12. Cost Management & Optimization
-AWS Pricing Models: On-Demand, Reserved, Spot, Savings Plans
+* AWS Pricing Models: On-Demand, Reserved, Spot, Savings Plans
 
-AWS Budgets & Cost Explorer
+* **AWS Budgets & Cost Explorer**
 
-Trusted Advisor Cost checks
+* Trusted Advisor Cost checks
 
-S3 lifecycle policies, EC2 right-sizing, Reserved Instances planning
+* S3 lifecycle policies, EC2 right-sizing, Reserved Instances planning
 
 ## 13. Exam Preparation & Practice
-Review of AWS Well-Architected Framework (Five Pillars)
+* Review of AWS Well-Architected Framework (Five Pillars)
 
-Sample exam questions & explanations
+* Sample exam questions & explanations
 
-Hands-on labs aligned with exam scenarios
+* Hands-on labs aligned with exam scenarios
 
-Real-world case studies
+* Real-world case studies
