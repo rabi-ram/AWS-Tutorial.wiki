@@ -23,21 +23,21 @@ Shared Responsibility Model
 AWS responsibilities vs Customer responsibilities
 
 2. Identity & Access Management (IAM)
-IAM Users, Groups, and Roles
+* IAM Users, Groups, and Roles
 
-Authentication & Authorization
+* Authentication & Authorization
 
-Assigning permissions via IAM Policies (JSON-based)
+* Assigning permissions via IAM Policies (JSON-based)
 
-MFA (Multi-Factor Authentication)
+* MFA (Multi-Factor Authentication)
 
-IAM Best Practices
+* IAM Best Practices
 
-IAM Role use cases: Cross-account access, EC2 roles
+* IAM Role use cases: Cross-account access, EC2 roles
 
-AWS Organizations
+* AWS Organizations
 
-Multi-account management, Service Control Policies (SCPs)
+* Multi-account management, Service Control Policies (SCPs)
 
 3. AWS Compute Services
 Amazon EC2 (Elastic Compute Cloud)
