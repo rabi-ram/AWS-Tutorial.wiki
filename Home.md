@@ -74,7 +74,7 @@
 
 ## 4. AWS Storage Services
 ### Amazon S3 (Simple Storage Service)
-*** Object storage for any type of data**
+**Object storage for any type of data**
 
 * Buckets, Objects, Versioning
 
