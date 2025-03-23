@@ -1,26 +1,26 @@
 # ## ********AWS Certified Solutions Architect – Associate Course Content Brief********
 ## 1. Introduction to AWS & Cloud Fundamentals
-What is Cloud Computing?
+### What is Cloud Computing?
 
-IaaS, PaaS, SaaS models
+* IaaS, PaaS, SaaS models
 
-Benefits: Scalability, Flexibility, Pay-as-you-go
+* Benefits: Scalability, Flexibility, Pay-as-you-go
 
-AWS Overview
+### AWS Overview
 
-History and global market position
+* History and global market position
 
-AWS Global Infrastructure
+### AWS Global Infrastructure
 
-Regions, Availability Zones (AZs), Edge Locations
+* Regions, Availability Zones (AZs), Edge Locations
 
-Concepts of High Availability and Fault Tolerance
+* Concepts of High Availability and Fault Tolerance
 
-AWS Free Tier Overview
+### AWS Free Tier Overview
 
-Shared Responsibility Model
+### Shared Responsibility Model
 
-AWS responsibilities vs Customer responsibilities
+* AWS responsibilities vs Customer responsibilities
 
 ## 2. Identity & Access Management (IAM)
 * IAM Users, Groups, and Roles
