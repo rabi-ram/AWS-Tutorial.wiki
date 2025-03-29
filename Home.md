@@ -219,7 +219,23 @@
 
 * (Optional Addition: Brief on Terraform usage for AWS)
 
-## 12. Cost Management & Optimization
+## 12. Amazon EKS (Elastic Kubernetes Service)
+
+### Introduction to Kubernetes and EKS
+
+### Creating an EKS Cluster
+
+### Configuring IAM Roles for EKS
+
+### Networking in EKS (VPC, Subnets, Security Groups)
+
+### Deploying Applications on EKS
+
+### Monitoring and Logging with CloudWatch and Prometheus
+
+### Scaling and Auto-healing in EKS
+
+## 13. Cost Management & Optimization
 * AWS Pricing Models: On-Demand, Reserved, Spot, Savings Plans
 
 * **AWS Budgets & Cost Explorer**
@@ -228,7 +244,7 @@
 
 * S3 lifecycle policies, EC2 right-sizing, Reserved Instances planning
 
-## 13. Exam Preparation & Practice
+## 14. Exam Preparation & Practice
 * Review of AWS Well-Architected Framework (Five Pillars)
 
 * Sample exam questions & explanations
